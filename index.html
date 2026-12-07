@@ -529,6 +529,13 @@ a { color: inherit; text-decoration: none; }
    ============================================================ */
 .info { background: var(--white); }
 .news-list { max-width: 820px; margin-inline: auto; border-top: 1px solid var(--line); }
+.news-older { max-width: 820px; margin: 22px auto 0; }
+.news-older summary { cursor: pointer; width: fit-content; margin-inline: auto; padding: 10px 24px; border: 1.5px solid var(--line); border-radius: 999px; font-size: 14.5px; font-weight: 700; color: var(--blue-deep); list-style: none; transition: border-color .2s ease, background .2s ease; }
+.news-older summary::-webkit-details-marker { display: none; }
+.news-older summary::after { content: "＋"; margin-left: 8px; }
+.news-older[open] summary::after { content: "－"; }
+.news-older summary:hover { border-color: var(--blue); background: var(--blue-tint, #eef4fb); }
+.news-older .news-list { margin-top: 22px; }
 .news-item {
   display: flex;
   align-items: center;
@@ -1167,9 +1174,9 @@ a { color: inherit; text-decoration: none; }
         <div class="message-body reveal">
           <p class="message-catch">いい出会いは、いい組織を作る。<br />いい組織は、人を輝かせる。</p>
           <p>株式会社SPRINGのウェブサイトをご覧いただき、誠にありがとうございます。</p>
-          <p>私たちは、人と企業の最適なマッチングを実現することで、社会に新たな価値を創造することを使命としています。採用市場において、企業様の成長を支援し、求職者の方々のキャリア実現をサポートすることが、私たちの喜びです。</p>
-          <p>「SPRING」という社名には、新しい季節の始まり、成長、そして希望という意味が込められています。桜の花が咲くように、一人ひとりの才能が開花し、企業様の発展につながる。そんな未来を創造していきたいと考えています。</p>
-          <p>採用支援のプロフェッショナルとして、常に最新のトレンドを把握し、お客様一社一社に最適なソリューションを提供してまいります。</p>
+          <p>株式会社SPRINGは、2026年2月に大阪・梅田で設立した採用支援会社です。採用代行・採用コンサルティング「スプリングクルー」と、20代・営業職の転職に強い人材紹介「スプリングキャリア」の2つの事業で、企業の採用を支援しています。</p>
+          <p>拠点は大阪・梅田、対応エリアは日本国内全域です。お打ち合わせや面接の代行は、オンラインでも対応しています。</p>
+          <p>採用の現場で積んできた経験をもとに、お客様一社一社の状況に合った支援を続けてまいります。</p>
           <p class="message-sign">代表取締役　吉本 春悟</p>
         </div>
         <div class="message-visual reveal">
@@ -1220,6 +1227,11 @@ a { color: inherit; text-decoration: none; }
 
       <ul class="news-list">
         <li class="news-item reveal">
+          <time datetime="2026-12-07">2026.12.07</time>
+          <span class="news-tag">サービス</span>
+          <p>大阪で採用代行をお探しの企業様向けに、「<a href="service/saiyo-daiko-osaka.html">大阪の採用代行</a>」のページを公開しました。</p>
+        </li>
+        <li class="news-item reveal">
           <time datetime="2026-12-01">2026.12.01</time>
           <span class="news-tag">コラム</span>
           <p>コラム「<a href="blog/saiyo-branding.html">採用ブランディングとは？中小企業の進め方5ステップ・費用の考え方・コンサルに頼む価値</a>」「<a href="blog/eigyo-tenshoku-nenshu.html">営業の転職で年収は上がる？上がる人の特徴と、年収交渉の進め方・伝え方の例</a>」を公開しました。</p>
@@ -1239,6 +1251,10 @@ a { color: inherit; text-decoration: none; }
           <span class="news-tag">コラム</span>
           <p>コラム「<a href="blog/kyujin-koukoku-jinzai-shoukai.html">求人広告と人材紹介の違いは？費用・向いているケース・使い分け方</a>」を公開しました。</p>
         </li>
+      </ul>
+      <details class="news-older">
+        <summary>これまでのお知らせを見る</summary>
+        <ul class="news-list">
         <li class="news-item reveal">
           <time datetime="2026-10-26">2026.10.26</time>
           <span class="news-tag">コラム</span>
@@ -1279,7 +1295,8 @@ a { color: inherit; text-decoration: none; }
           <span class="news-tag">お知らせ</span>
           <p>株式会社SPRINGを設立いたしました。</p>
         </li>
-      </ul>
+        </ul>
+      </details>
     </div>
   </section>
 
@@ -1294,8 +1311,8 @@ a { color: inherit; text-decoration: none; }
       <div class="company-grid">
         <div class="company-lead reveal">
           <p class="company-catch">パートナーとして共に創る</p>
-          <p>私たちは、人と企業の最適なマッチングを実現することで、社会に新たな価値を創造することを使命としています。採用市場において、企業様の成長を支援し、求職者の方々のキャリア実現をサポートすることが、私たちの喜びです。</p>
-          <p>「SPRING」という社名には、新しい季節の始まり、成長、そして希望という意味が込められています。桜の花が咲くように、一人ひとりの才能が開花し、企業様の発展につながる。そんな未来を創造していきたいと考えています。</p>
+          <p>株式会社SPRINGは、2026年2月に大阪・梅田で設立した採用支援会社です。採用代行・採用コンサルティング「スプリングクルー」と、20代・営業職の転職に強い人材紹介「スプリングキャリア」の2つの事業で、企業の採用を支援しています。</p>
+          <p>拠点は大阪・梅田、対応エリアは日本国内全域です。お打ち合わせや面接の代行は、オンラインでも対応しています。</p>
         </div>
 
         <div class="company-table reveal">
