@@ -18,7 +18,7 @@
   <link rel="apple-touch-icon" href="/images/favicon-180.png?v=20261014" />
   <script>if('serviceWorker' in navigator){navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister();});}).catch(function(){});if(window.caches&&caches.keys){caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k);});}).catch(function(){});}}</script>
   <title>採用担当者向けのお役立ち資料（無料ダウンロード）｜株式会社SPRING</title>
-  <meta name="description" content="採用担当者・面接官の方向けの資料を、無料でダウンロードいただけます。面接評価シート、面接質問集、スカウト文面の例文集、必要な応募数の逆算シート、採用代行の見積もり比較シートなど、そのまま使えるExcel・Word・PDFをそろえています。" />
+  <meta name="description" content="採用担当者・面接官の方向けの資料を、無料でダウンロードいただけます。面接評価シート、面接質問集、スカウト文面の例文集、紹介会社へのフィードバック例文集、必要な応募数の逆算シート、内定から入社までの連絡スケジュール表など、そのまま使えるExcel・PDFをそろえています。" />
   <link rel="canonical" href="https://spring-career.com/shiryo/" />
   <meta property="og:site_name" content="株式会社SPRING" />
   <meta property="og:title" content="採用担当者向けのお役立ち資料（無料）｜株式会社SPRING" />
@@ -152,6 +152,8 @@ h1,h2,.subhero p,.done p,.sub{word-break:auto-phrase;}
 /* お役立ち資料：文章の見本・ほかの資料・一覧 */
 .doc-prev{background:#fff;padding:14px 16px;font-size:13px;line-height:1.8;color:#2f3946;}
 .doc-prev p+p{margin-top:8px;}
+.sheet-prev td.in.t{text-align:left;white-space:normal;font-weight:500;}
+@media(max-width:560px){.sheet-prev table{font-size:11.5px;}.sheet-prev th,.sheet-prev td{padding:6px 6px;}}
 .doc-prev b{display:inline-block;font-size:11.5px;color:var(--blue-deep);background:var(--blue-tint);border-radius:4px;padding:0 8px;margin-right:8px;line-height:1.9;}
 .crumb a+a{margin-left:0;}
 .done .more{margin-top:22px;padding-top:18px;border-top:1px dashed var(--line);text-align:left;}
@@ -291,6 +293,7 @@ h1,h2,.subhero p,.done p,.sub{word-break:auto-phrase;}
   </section>
 
   <div class="container mat-wrap">
+      <h2 class="mat-cat">採用代行の検討</h2>
       <div class="mat-grid">
         <a class="mat" href="../document.html">
           <span class="kind pdf">PDF</span>
@@ -306,6 +309,10 @@ h1,h2,.subhero p,.done p,.sub{word-break:auto-phrase;}
           <p>見積もりを同じ条件にそろえて、3社まで並べて比べられます。期間の総額は自動で計算されます。</p>
           <span class="go">内容を見る</span>
         </a>
+      </div>
+
+      <h2 class="mat-cat">面接・見極め</h2>
+      <div class="mat-grid">
         <a class="mat" href="../mensetsu-hyoka-sheet.html">
           <span class="kind xl">Excel（.xlsx）・4シート</span>
           <span class="cat">面接・見極め</span>
@@ -327,6 +334,42 @@ h1,h2,.subhero p,.done p,.sub{word-break:auto-phrase;}
           <p>学生時代の行動から評価する8項目。質問例つきで、合計点と判定が自動で出ます。</p>
           <span class="go">内容を見る</span>
         </a>
+        <a class="mat" href="oubosha-shitsumon-qa-sheet.html">
+          <span class="kind xl">Excel（.xlsx）・4シート</span>
+          <span class="cat">面接・見極め</span>
+          <h3>応募者からの質問Q＆Aシート</h3>
+          <p>応募者からよく聞かれる36の質問に、答えるときのポイントつき。自社の答えを書きこんで面接官に共有できます。</p>
+          <span class="go">内容を見る</span>
+        </a>
+        <a class="mat" href="mensetsu-mesen-awase-sheet.html">
+          <span class="kind xl">Excel（.xlsx）・8シート</span>
+          <span class="cat">面接・見極め</span>
+          <h3>面接の目線合わせシート</h3>
+          <p>最終面接官に聞く12の質問、見る項目の分担表、結果の振り返り表。基準のずれが自動で分かります。</p>
+          <span class="go">内容を見る</span>
+        </a>
+      </div>
+
+      <h2 class="mat-cat">人材紹介会社との付き合い方</h2>
+      <div class="mat-grid">
+        <a class="mat" href="kyujinhyo-kinyu-sheet.html">
+          <span class="kind xl">Excel（.xlsx）・5シート</span>
+          <span class="cat">人材紹介会社との付き合い方</span>
+          <h3>紹介会社に渡す求人票の記入シート</h3>
+          <p>紹介会社に伝える34項目を、書き方のポイントつきで整理。記入例と、よくない例の直し方つきです。</p>
+          <span class="go">内容を見る</span>
+        </a>
+        <a class="mat" href="shokai-feedback-reibun-shu.html">
+          <span class="kind pdf">PDF・20ページ</span>
+          <span class="cat">人材紹介会社との付き合い方</span>
+          <h3>紹介会社への選考フィードバック例文集</h3>
+          <p>合格・見送り・保留など場面別の例文8本。1人1行の共有表、よくない例と直し方、チェックリストつきです。</p>
+          <span class="go">内容を見る</span>
+        </a>
+      </div>
+
+      <h2 class="mat-cat">採用計画・数字</h2>
+      <div class="mat-grid">
         <a class="mat" href="oubo-gyakusan-sheet.html">
           <span class="kind xl">Excel（.xlsx）・5シート</span>
           <span class="cat">採用計画・数字</span>
@@ -334,6 +377,10 @@ h1,h2,.subhero p,.done p,.sub{word-break:auto-phrase;}
           <p>採用したい人数と通過率を入れると、必要な応募数と面接の件数が自動で出ます。</p>
           <span class="go">内容を見る</span>
         </a>
+      </div>
+
+      <h2 class="mat-cat">スカウト・母集団づくり</h2>
+      <div class="mat-grid">
         <a class="mat" href="scout-reibun-shu.html">
           <span class="kind pdf">PDF・21ページ</span>
           <span class="cat">スカウト・母集団づくり</span>
@@ -342,7 +389,18 @@ h1,h2,.subhero p,.done p,.sub{word-break:auto-phrase;}
           <span class="go">内容を見る</span>
         </a>
       </div>
-      <p class="mat-note">資料は順次追加しています（現在 7 点）。「こんな資料がほしい」というご要望や、資料の内容についてのご質問は、<a href="../contact.html">お問い合わせ</a>からお知らせください。採用の進め方のご相談は、<a href="https://timerex.net/s/spring-career/2311f7ce" target="_blank" rel="noopener">こちらから日程を選んで予約</a>いただけます（60分・無料）。</p>
+
+      <h2 class="mat-cat">内定・入社</h2>
+      <div class="mat-grid">
+        <a class="mat" href="naitei-nyusha-schedule-sheet.html">
+          <span class="kind xl">Excel（.xlsx）・5シート</span>
+          <span class="cat">内定・入社</span>
+          <h3>内定から入社までの連絡スケジュール表</h3>
+          <p>内定日と入社日を入れると、17の連絡の予定日が自動で出ます。連絡文の例5つつきです。</p>
+          <span class="go">内容を見る</span>
+        </a>
+      </div>
+      <p class="mat-note">資料は順次追加しています（現在 12 点）。「こんな資料がほしい」というご要望や、資料の内容についてのご質問は、<a href="../contact.html">お問い合わせ</a>からお知らせください。採用の進め方のご相談は、<a href="https://timerex.net/s/spring-career/2311f7ce" target="_blank" rel="noopener">こちらから日程を選んで予約</a>いただけます（60分・無料）。</p>
   </div>
 
   <!-- Footer -->
