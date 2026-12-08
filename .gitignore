@@ -1,2 +1,5 @@
 .DS_Store
 **/.DS_Store
+
+# Excel・Wordを開いている間にできる一時ファイル
+~$*
