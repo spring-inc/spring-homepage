@@ -137,6 +137,19 @@ table.cmp td{min-width:8.5em;}
 .foot-inner a{color:#cfe1f4;font-size:14.5px;font-weight:700;}
 .foot-addr{font-size:13.5px;color:#b8c3d1;width:100%;border-top:1px solid rgba(255,255,255,.1);padding-top:18px;margin-top:6px;}
 .copyright{text-align:center;font-family:var(--deco);letter-spacing:.12em;font-size:13.5px;color:#aab6c5;margin-top:20px;}
+/* 資料の案内ボックス */
+.dl-box{border:2px solid var(--blue);border-radius:14px;background:var(--blue-tint);padding:22px 24px 24px;margin:28px 0;}
+.dl-box .dl-label{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;color:#fff;background:var(--blue);border-radius:999px;padding:3px 13px;margin-bottom:10px;}
+.dl-box .dl-title{font-family:var(--serif);font-size:clamp(17px,2.4vw,20px);font-weight:700;color:var(--blue-deep);margin-bottom:8px;line-height:1.5;}
+.dl-box p{font-size:15.5px;margin-bottom:10px;}
+.dl-box ul{margin:0 0 16px 1.2em;font-size:15.5px;}
+.dl-box li{margin-bottom:4px;}
+.dl-box a.dl-go{display:inline-flex;align-items:center;gap:8px;background:var(--blue-deep);color:#fff;font-weight:700;font-size:15.5px;padding:12px 26px;border-radius:999px;transition:background .2s;}
+.dl-box a.dl-go:hover{background:var(--blue);}
+.script-box{background:#fff;border:1px solid var(--blue-soft);border-left:5px solid var(--blue);border-radius:10px;padding:16px 20px;margin:18px 0 22px;font-size:15.5px;}
+.script-box p{margin-bottom:10px;}
+.script-box p:last-child{margin-bottom:0;}
+.script-box .sb-label{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--blue);margin-bottom:6px;}
 /* gnav-css:start（共通メニュー・共通フッター。資料/制作用/apply_nav.py が書き込む） */
 .gh{position:sticky;top:0;z-index:100;background:rgba(247,250,253,.97);box-shadow:0 6px 22px -18px rgba(18,58,115,.55);font-family:"Noto Sans JP",sans-serif;line-height:1.5;}
 .gh.gh--over{position:fixed;inset:0 0 auto 0;background:transparent;box-shadow:none;transition:background .3s ease,box-shadow .3s ease;}
@@ -324,7 +337,17 @@ table.cmp td{min-width:8.5em;}
       <p>求人広告を出して応募を待つだけでは、売り手市場では埋もれがちです。とくに優秀層ほど転職活動を積極的にしていないため、<strong>企業から声をかける「攻め」の手法</strong>も必要になります。</p>
       <h3>5. 応募後の対応が遅い</h3>
       <p>実は「集まっていないのではなく、集めた候補者を逃している」ケースも多くあります。<strong>応募への返信や日程調整が遅れるだけで、候補者は他社に流れます</strong>。母集団形成と選考スピードはセットで見直しましょう。</p>
-      <p>自社がどこでつまずいているかを、数字とチェック項目で確かめられる<a class="inline" href="../shiryo/oubo-genin-check-sheet.html">応募が集まらないときの原因チェックシート（PDF・無料）</a>を用意しています。</p>
+      <div class="dl-box">
+        <span class="dl-label">無料ダウンロード</span>
+        <p class="dl-title">応募が集まらないときの原因チェックシート（PDF・16ページ）</p>
+        <p>自社がどこでつまずいているかを、数字とチェック項目で確かめられます。</p>
+        <ul>
+          <li>原因を5つに分けて、25項目で確かめる</li>
+          <li>数字から原因を見分ける表つき</li>
+          <li>原因ごとの「最初に変えること」つき</li>
+        </ul>
+        <a class="dl-go" href="../shiryo/oubo-genin-check-sheet.html" data-gcta="column_dl_box">チェックシートをダウンロードする（無料）</a>
+      </div>
 
       <h2 id="s4">母集団形成の手法は？費用と特徴の比較</h2>
       <p>母集団形成の手法には、それぞれ得意・不得意と費用のかかり方の違いがあります。ひとつに頼るのではなく、ターゲットに合わせて組み合わせるのが基本です。</p>

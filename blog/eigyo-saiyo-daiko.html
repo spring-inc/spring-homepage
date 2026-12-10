@@ -137,6 +137,19 @@ table.cmp td{min-width:8.5em;}
 .foot-inner a{color:#cfe1f4;font-size:14.5px;font-weight:700;}
 .foot-addr{font-size:13.5px;color:#b8c3d1;width:100%;border-top:1px solid rgba(255,255,255,.1);padding-top:18px;margin-top:6px;}
 .copyright{text-align:center;font-family:var(--deco);letter-spacing:.12em;font-size:13.5px;color:#aab6c5;margin-top:20px;}
+/* 資料の案内ボックス */
+.dl-box{border:2px solid var(--blue);border-radius:14px;background:var(--blue-tint);padding:22px 24px 24px;margin:28px 0;}
+.dl-box .dl-label{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;color:#fff;background:var(--blue);border-radius:999px;padding:3px 13px;margin-bottom:10px;}
+.dl-box .dl-title{font-family:var(--serif);font-size:clamp(17px,2.4vw,20px);font-weight:700;color:var(--blue-deep);margin-bottom:8px;line-height:1.5;}
+.dl-box p{font-size:15.5px;margin-bottom:10px;}
+.dl-box ul{margin:0 0 16px 1.2em;font-size:15.5px;}
+.dl-box li{margin-bottom:4px;}
+.dl-box a.dl-go{display:inline-flex;align-items:center;gap:8px;background:var(--blue-deep);color:#fff;font-weight:700;font-size:15.5px;padding:12px 26px;border-radius:999px;transition:background .2s;}
+.dl-box a.dl-go:hover{background:var(--blue);}
+.script-box{background:#fff;border:1px solid var(--blue-soft);border-left:5px solid var(--blue);border-radius:10px;padding:16px 20px;margin:18px 0 22px;font-size:15.5px;}
+.script-box p{margin-bottom:10px;}
+.script-box p:last-child{margin-bottom:0;}
+.script-box .sb-label{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--blue);margin-bottom:6px;}
 /* gnav-css:start（共通メニュー・共通フッター。資料/制作用/apply_nav.py が書き込む） */
 .gh{position:sticky;top:0;z-index:100;background:rgba(247,250,253,.97);box-shadow:0 6px 22px -18px rgba(18,58,115,.55);font-family:"Noto Sans JP",sans-serif;line-height:1.5;}
 .gh.gh--over{position:fixed;inset:0 0 auto 0;background:transparent;box-shadow:none;transition:background .3s ease,box-shadow .3s ease;}
@@ -340,7 +353,18 @@ table.cmp td{min-width:8.5em;}
         </table>
       </div>
       <p>大切なのは、<strong>面接官全員が同じ基準で点をつけること</strong>です。評価の観点と点のつけ方を事前にそろえておくと、「誰が面接したか」で合否が変わることを防げます。</p>
-      <p>上の表の観点をそのまま使える形にした、<a class="inline" href="../mensetsu-hyoka-sheet.html">営業職の面接評価シート（Excel・無料）</a>を用意しています。質問の例と点数の目安つきで、評価を入れると合計点と判定が自動で出ます。面接で聞く質問と深掘りの仕方は、<a class="inline" href="../shiryo/eigyo-mensetsu-shitsumon-shu.html">営業職の面接質問集（PDF・無料）</a>にまとめています。一次面接と最終面接で合否の基準がずれるときは、<a class="inline" href="../shiryo/mensetsu-mesen-awase-sheet.html">面接の目線合わせシート（Excel・無料）</a>も使えます。</p>
+      <div class="dl-box">
+        <span class="dl-label">無料ダウンロード</span>
+        <p class="dl-title">営業職の面接評価シート（Excel）</p>
+        <p>上の表の観点を、面接でそのまま使える形にしました。</p>
+        <ul>
+          <li>8つの評価項目と、項目ごとの「確認する質問の例」</li>
+          <li>「良い回答のサイン」と「注意したいサイン」、点数の目安つき</li>
+          <li>評価を入れると、合計点と判定が自動で出る</li>
+        </ul>
+        <a class="dl-go" href="../mensetsu-hyoka-sheet.html" data-gcta="column_dl_box">評価シートをダウンロードする（無料）</a>
+      </div>
+      <p>面接で聞く質問と深掘りの仕方は、<a class="inline" href="../shiryo/eigyo-mensetsu-shitsumon-shu.html" data-gcta="column_dl_inline">営業職の面接質問集（PDF・無料）</a>にまとめています。一次面接と最終面接で合否の基準がずれるときは、<a class="inline" href="../shiryo/mensetsu-mesen-awase-sheet.html" data-gcta="column_dl_inline">面接の目線合わせシート（Excel・無料）</a>も使えます。</p>
       <div class="callout">
         <strong>未経験者を採用する場合：</strong>営業経験がない候補者は、アルバイトや部活動などで<strong>「目標に向けて自分で工夫した経験」</strong>を聞きます。成果の大きさよりも、うまくいかなかったときにどう考えて動いたかに、営業としての伸びしろが表れます。
       </div>

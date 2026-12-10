@@ -255,6 +255,15 @@ a{color:inherit;text-decoration:none;}
 .faq .a{padding:0 22px 20px 47px;font-size:15px;color:#333d4a;}
 
 /* related columns */
+/* 検討に使える資料 */
+.tool-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:22px;}
+.tool-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--blue-soft);border-radius:16px;padding:22px 24px;transition:border-color .2s,transform .25s ease,box-shadow .25s ease;}
+.tool-card:hover{border-color:var(--blue);transform:translateY(-3px);box-shadow:0 16px 34px -22px rgba(18,58,115,.45);}
+.tool-card .tk{align-self:flex-start;font-size:12.5px;font-weight:700;letter-spacing:.06em;color:var(--blue-deep);background:var(--blue-tint);border-radius:999px;padding:3px 12px;margin-bottom:10px;}
+.tool-card strong{font-family:var(--serif);font-size:17.5px;line-height:1.55;color:var(--ink);margin-bottom:8px;}
+.tool-card .td{font-size:14.5px;color:#2f3946;margin-bottom:14px;}
+.tool-card .tg{margin-top:auto;font-size:14.5px;font-weight:700;color:var(--blue);}
+@media(max-width:760px){.tool-grid{grid-template-columns:1fr;}}
 .rel-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;list-style:none;}
 .rel-list a{display:block;height:100%;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;font-size:15px;font-weight:700;color:var(--ink);transition:border-color .2s,color .2s;}
 .rel-list a:hover{border-color:var(--blue);color:var(--blue-deep);}
@@ -549,6 +558,27 @@ a{color:inherit;text-decoration:none;}
           <a href="../contact.html" class="btn solid" data-cta="price_contact">無料で見積もりを相談する</a>
         </div>
       </div>
+    </section>
+
+    <!-- 検討に使える資料 -->
+    <section class="sec" id="tools">
+      <div class="sec-head"><span class="en">Download</span><h2>検討に使える資料（無料）</h2></div>
+      <p class="lead">採用代行を頼むかどうか、どこまで任せるかを社内で検討するときに、そのまま使える資料です。</p>
+      <div class="tool-grid">
+        <a href="../shiryo/saiyo-daiko-irai-mae-checklist.html" class="tool-card" data-cta="tools_iraimae">
+          <span class="tk">PDF・14ページ</span>
+          <strong>採用代行を頼む前に決めることチェックリスト</strong>
+          <span class="td">頼む前に決めておく7つのことと、24の業務を「自社・任せる・相談」に分ける切り分け表です。</span>
+          <span class="tg">ダウンロードページへ →</span>
+        </a>
+        <a href="../shiryo/saiyo-daiko-mitsumori-hikaku-sheet.html" class="tool-card" data-cta="tools_mitsumori">
+          <span class="tk">Excel・4シート</span>
+          <strong>採用代行の見積もり比較シート</strong>
+          <span class="td">見積もりを同じ条件にそろえて、3社まで並べて比べられます。期間の総額は自動で計算されます。</span>
+          <span class="tg">ダウンロードページへ →</span>
+        </a>
+      </div>
+      <p class="note">面接評価シートなど、そのほかの資料は<a href="../shiryo/index.html" class="txt-link" data-cta="tools_index">お役立ち資料の一覧</a>からご覧いただけます。</p>
     </section>
 
     <!-- 拠点 -->

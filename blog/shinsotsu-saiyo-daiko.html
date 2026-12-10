@@ -137,6 +137,19 @@ table.cmp td{min-width:8.5em;}
 .foot-inner a{color:#cfe1f4;font-size:14.5px;font-weight:700;}
 .foot-addr{font-size:13.5px;color:#b8c3d1;width:100%;border-top:1px solid rgba(255,255,255,.1);padding-top:18px;margin-top:6px;}
 .copyright{text-align:center;font-family:var(--deco);letter-spacing:.12em;font-size:13.5px;color:#aab6c5;margin-top:20px;}
+/* 資料の案内ボックス */
+.dl-box{border:2px solid var(--blue);border-radius:14px;background:var(--blue-tint);padding:22px 24px 24px;margin:28px 0;}
+.dl-box .dl-label{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;color:#fff;background:var(--blue);border-radius:999px;padding:3px 13px;margin-bottom:10px;}
+.dl-box .dl-title{font-family:var(--serif);font-size:clamp(17px,2.4vw,20px);font-weight:700;color:var(--blue-deep);margin-bottom:8px;line-height:1.5;}
+.dl-box p{font-size:15.5px;margin-bottom:10px;}
+.dl-box ul{margin:0 0 16px 1.2em;font-size:15.5px;}
+.dl-box li{margin-bottom:4px;}
+.dl-box a.dl-go{display:inline-flex;align-items:center;gap:8px;background:var(--blue-deep);color:#fff;font-weight:700;font-size:15.5px;padding:12px 26px;border-radius:999px;transition:background .2s;}
+.dl-box a.dl-go:hover{background:var(--blue);}
+.script-box{background:#fff;border:1px solid var(--blue-soft);border-left:5px solid var(--blue);border-radius:10px;padding:16px 20px;margin:18px 0 22px;font-size:15.5px;}
+.script-box p{margin-bottom:10px;}
+.script-box p:last-child{margin-bottom:0;}
+.script-box .sb-label{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--blue);margin-bottom:6px;}
 /* gnav-css:start（共通メニュー・共通フッター。資料/制作用/apply_nav.py が書き込む） */
 .gh{position:sticky;top:0;z-index:100;background:rgba(247,250,253,.97);box-shadow:0 6px 22px -18px rgba(18,58,115,.55);font-family:"Noto Sans JP",sans-serif;line-height:1.5;}
 .gh.gh--over{position:fixed;inset:0 0 auto 0;background:transparent;box-shadow:none;transition:background .3s ease,box-shadow .3s ease;}
@@ -375,7 +388,18 @@ table.cmp td{min-width:8.5em;}
       <h3>2. 説明会から面接までを空けすぎない</h3>
       <p>説明会から面接まで3週間以上あくと、その間に他社の選考が進みます。<strong>面接の候補日は、説明会から2週間以内</strong>に設定するのが目安です。</p>
       <h3>3. 一次面接の評価基準をそろえる</h3>
-      <p>新卒の一次面接で見るのは、<strong>やり切った経験とその成果</strong>、<strong>挫折をどう乗り越えたか（人のせいにしていないか）</strong>、<strong>事実→行動→結果を言葉にできるか</strong>、<strong>質問の意図をくんで答えられるか</strong>、Web面接のマナーなどです。お見送りの理由が「印象」に偏っている会社は、面接官ごとに基準がずれています。理由を選択式にして根拠を必ず書く形にすると、代行会社と社内で判断がそろいます。評価項目と質問の例は、<a class="inline" href="../shiryo/shinsotsu-mensetsu-hyoka-sheet.html">新卒採用の面接評価シート（Excel・無料）</a>にまとめています。</p>
+      <p>新卒の一次面接で見るのは、<strong>やり切った経験とその成果</strong>、<strong>挫折をどう乗り越えたか（人のせいにしていないか）</strong>、<strong>事実→行動→結果を言葉にできるか</strong>、<strong>質問の意図をくんで答えられるか</strong>、Web面接のマナーなどです。お見送りの理由が「印象」に偏っている会社は、面接官ごとに基準がずれています。理由を選択式にして根拠を必ず書く形にすると、代行会社と社内で判断がそろいます。</p>
+      <div class="dl-box">
+        <span class="dl-label">無料ダウンロード</span>
+        <p class="dl-title">新卒採用の面接評価シート（Excel）</p>
+        <p>評価項目と質問の例を、面接でそのまま使える形にしました。</p>
+        <ul>
+          <li>学生時代の行動から評価する8項目と、項目ごとの質問の例</li>
+          <li>「良い回答のサイン」と「注意したいサイン」、点数の目安つき</li>
+          <li>評価を入れると、合計点と判定が自動で出る</li>
+        </ul>
+        <a class="dl-go" href="../shiryo/shinsotsu-mensetsu-hyoka-sheet.html" data-gcta="column_dl_box">評価シートをダウンロードする（無料）</a>
+      </div>
       <h3>4. 他社の選考状況を毎回聞く</h3>
       <p>面接や面談のたびに他社の選考状況を聞いていない会社は、辞退されるまで気づけません。代行会社には、<strong>聞いた内容を毎回共有してもらう</strong>ようにします。</p>
       <h3>5. 集客より先に「つながり」を見る</h3>
