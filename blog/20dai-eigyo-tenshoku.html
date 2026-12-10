@@ -124,6 +124,19 @@ table.cmp th{background:var(--blue-tint);color:var(--blue-deep);font-weight:700;
 .foot-inner a{color:#cfe1f4;font-size:14.5px;font-weight:700;}
 .foot-addr{font-size:13.5px;color:#b8c3d1;width:100%;border-top:1px solid rgba(255,255,255,.1);padding-top:18px;margin-top:6px;}
 .copyright{text-align:center;font-family:var(--deco);letter-spacing:.12em;font-size:13.5px;color:#aab6c5;margin-top:20px;}
+/* 資料の案内ボックス */
+.dl-box{border:2px solid var(--blue);border-radius:14px;background:var(--blue-tint);padding:22px 24px 24px;margin:28px 0;}
+.dl-box .dl-label{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;color:#fff;background:var(--blue);border-radius:999px;padding:3px 13px;margin-bottom:10px;}
+.dl-box .dl-title{font-family:var(--serif);font-size:clamp(17px,2.4vw,20px);font-weight:700;color:var(--blue-deep);margin-bottom:8px;line-height:1.5;}
+.dl-box p{font-size:15.5px;margin-bottom:10px;}
+.dl-box ul{margin:0 0 16px 1.2em;font-size:15.5px;}
+.dl-box li{margin-bottom:4px;}
+.dl-box a.dl-go{display:inline-flex;align-items:center;gap:8px;background:var(--blue-deep);color:#fff;font-weight:700;font-size:15.5px;padding:12px 26px;border-radius:999px;transition:background .2s;}
+.dl-box a.dl-go:hover{background:var(--blue);}
+.script-box{background:#fff;border:1px solid var(--blue-soft);border-left:5px solid var(--blue);border-radius:10px;padding:16px 20px;margin:18px 0 22px;font-size:15.5px;}
+.script-box p{margin-bottom:10px;}
+.script-box p:last-child{margin-bottom:0;}
+.script-box .sb-label{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--blue);margin-bottom:6px;}
 /* gnav-css:start（共通メニュー・共通フッター。資料/制作用/apply_nav.py が書き込む） */
 .gh{position:sticky;top:0;z-index:100;background:rgba(247,250,253,.97);box-shadow:0 6px 22px -18px rgba(18,58,115,.55);font-family:"Noto Sans JP",sans-serif;line-height:1.5;}
 .gh.gh--over{position:fixed;inset:0 0 auto 0;background:transparent;box-shadow:none;transition:background .3s ease,box-shadow .3s ease;}
@@ -312,6 +325,18 @@ table.cmp th{background:var(--blue-tint);color:var(--blue-deep);font-weight:700;
       </ol>
       <p>ひとりで進めると、特に「①自己分析」と「④書類・⑤面接」でつまずきがちです。第三者の視点を入れることで、<strong>自分では気づけない強みや、伝わる見せ方</strong>が見えてきます。</p>
 
+      <div class="dl-box">
+        <span class="dl-label">無料ツール</span>
+        <p class="dl-title">履歴書メーカー｜履歴書と職務経歴書をPDFで作れます</p>
+        <p>「④応募・書類作成」は、下のツールですぐに始められます。</p>
+        <ul>
+          <li>入力欄を埋めるだけで、一般的な形式に仕上がります（記入例つき）</li>
+          <li>登録は不要です。入力した内容は、お使いのブラウザの中にだけ保存されます</li>
+          <li>転職用・新卒用・アルバイト用に対応しています</li>
+        </ul>
+        <a class="dl-go" href="https://lp.spring-career.com/rirekisho?utm_source=hp&amp;utm_medium=referral&amp;utm_campaign=rirekisho&amp;utm_content=20dai-eigyo-tenshoku_inline" target="_blank" rel="noopener" data-gcta="rirekisho_inline">履歴書を作る（無料）</a>
+      </div>
+
       <h2 id="s6">よくある失敗と対策</h2>
       <h3>失敗1：勢いで辞めてから探し始める</h3>
       <p>収入が途切れると焦りが生まれ、<strong>条件の妥協につながりやすくなります</strong>。まずは在職中に情報収集から始めましょう。</p>
@@ -339,6 +364,7 @@ table.cmp th{background:var(--blue-tint);color:var(--blue-deep);font-weight:700;
         <div class="btns">
           <a href="https://lp.spring-career.com/?utm_source=hp&utm_medium=referral&utm_content=column" class="primary">スプリングキャリアの詳細</a>
           <a href="https://lin.ee/Vz5wzeB" class="line" target="_blank" rel="noopener">LINEで相談する</a>
+          <a href="https://lp.spring-career.com/rirekisho?utm_source=hp&amp;utm_medium=referral&amp;utm_campaign=rirekisho&amp;utm_content=20dai-eigyo-tenshoku_bottom" class="ghost" target="_blank" rel="noopener" data-gcta="rirekisho_bottom">履歴書を作る（無料）</a>
           <a href="../contact.html" class="ghost">お問い合わせ</a>
         </div>
       </div>
@@ -376,6 +402,7 @@ table.cmp th{background:var(--blue-tint);color:var(--blue-deep);font-weight:700;
           <ul>
             <li><a href="../service/agent.html">人材紹介「スプリングキャリア」</a></li>
             <li><a href="https://lp.spring-career.com/?utm_source=hp&amp;utm_medium=referral&amp;utm_content=footer" target="_blank" rel="noopener">転職のご相談（専用ページ）</a></li>
+            <li><a href="https://lp.spring-career.com/rirekisho?utm_source=hp&amp;utm_medium=referral&amp;utm_campaign=rirekisho&amp;utm_content=footer" target="_blank" rel="noopener" data-gcta="footer_rirekisho">履歴書メーカー（無料）</a></li>
             <li><a href="https://lin.ee/Vz5wzeB" target="_blank" rel="noopener">LINEで相談する</a></li>
           </ul>
         </div>
