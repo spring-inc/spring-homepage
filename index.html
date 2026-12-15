@@ -867,6 +867,19 @@ a { color: inherit; text-decoration: none; }
 .col-card h3 { font-size: 16px; line-height: 1.7; color: var(--ink); word-break: auto-phrase; }
 .col-more { text-align: center; margin-top: 34px; }
 
+/* お役立ち資料（無料） */
+.tools { background: var(--cream); }
+.tool-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.tool-card {
+  display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 22px 22px 22px;
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.tool-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--blue-soft); }
+.tool-kind { align-self: flex-start; font-size: 13px; font-weight: 700; color: var(--blue-deep); background: var(--blue-tint); border: 1px solid var(--blue-soft); border-radius: 999px; padding: 2px 11px; margin-bottom: 10px; }
+.tool-card h3 { font-family: var(--serif); font-size: 17.5px; line-height: 1.6; color: var(--blue-deep); margin-bottom: 8px; word-break: auto-phrase; }
+.tool-card p { font-size: 15px; color: #333d4a; line-height: 1.85; }
+.tool-go { margin-top: auto; padding-top: 14px; font-size: 14.5px; font-weight: 700; color: var(--blue); }
+
 /* ---------- Keyframes ---------- */
 @keyframes fadeUp { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
 
@@ -896,7 +909,7 @@ a { color: inherit; text-decoration: none; }
    Responsive
    ============================================================ */
 @media (max-width: 900px) {
-  .case-grid, .col-grid { grid-template-columns: 1fr; }
+  .case-grid, .col-grid, .tool-grid { grid-template-columns: 1fr; }
   .mid-cta-inner { flex-direction: column; align-items: flex-start; }
   .message-grid, .company-grid { grid-template-columns: 1fr; gap: 40px; }
   .message-visual { order: -1; }
@@ -1205,6 +1218,38 @@ a { color: inherit; text-decoration: none; }
         <a href="service/rpo.html">採用代行・採用コンサルティングの事例・支援内容 →</a>
       </div>
       <p class="case-note">※守秘義務のため、企業名は業種のみの表記としています。</p>
+    </div>
+  </section>
+
+  <!-- ===== お役立ち資料（無料） ===== -->
+  <section class="section tools" id="tools">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-en">Download</span>
+        <h2 class="section-title">お役立ち資料（無料）</h2>
+        <p class="section-sub">企業のご担当者様向けに、採用の現場でそのまま使える資料をご用意しています。</p>
+      </div>
+      <div class="tool-grid">
+        <a href="mensetsu-hyoka-sheet.html" class="tool-card reveal" data-gcta="top_tools_hyoka">
+          <span class="tool-kind">Excel・4シート</span>
+          <h3>営業職の面接評価シート</h3>
+          <p>営業職の面接で使う8つの評価項目。質問例つきで、合計点と判定が自動で出ます。</p>
+          <span class="tool-go">内容を見る →</span>
+        </a>
+        <a href="shiryo/oubo-genin-check-sheet.html" class="tool-card reveal" data-gcta="top_tools_oubo">
+          <span class="tool-kind">PDF・16ページ</span>
+          <h3>応募が集まらないときの原因チェックシート</h3>
+          <p>原因を5つに分けて、25項目で確かめます。数字からの見分け方と、最初に変えることつきです。</p>
+          <span class="tool-go">内容を見る →</span>
+        </a>
+        <a href="shiryo/saiyo-daiko-irai-mae-checklist.html" class="tool-card reveal" data-gcta="top_tools_iraimae">
+          <span class="tool-kind">PDF・14ページ</span>
+          <h3>採用代行を頼む前に決めることチェックリスト</h3>
+          <p>頼む前に決めておく7つのことと、24の業務を「自社・任せる・相談」に分ける切り分け表です。</p>
+          <span class="tool-go">内容を見る →</span>
+        </a>
+      </div>
+      <div class="col-more"><a href="shiryo/index.html" class="btn btn-ghost" data-gcta="top_tools_index">お役立ち資料の一覧を見る</a></div>
     </div>
   </section>
 
