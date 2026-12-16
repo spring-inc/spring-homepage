@@ -89,6 +89,15 @@ img{max-width:100%;display:block;}
 .toc li::before{content:counter(n,decimal-leading-zero);font-family:var(--deco);font-weight:700;color:var(--blue);font-size:16px;flex:none;width:22px;}
 .points{margin-top:22px;background:var(--cream-2);border-radius:12px;padding:16px 20px;font-size:15px;color:#2f3946;}
 .points b{color:var(--blue-deep);}
+/* 資料の中面 */
+.card h3.inside-h{font-family:var(--serif);font-size:17px;color:var(--ink);margin:26px 0 12px;}
+.inside{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 14px;}
+.inside figure{margin:0;}
+.inside img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line);box-shadow:0 12px 26px -18px rgba(18,58,115,.5);}
+.inside figcaption{font-size:13.5px;font-weight:700;color:var(--blue-deep);margin-top:7px;line-height:1.5;}
+/* スマホ：入力欄の前に資料の表紙を見せる */
+.peek{display:none;}
+#docInfo{scroll-margin-top:84px;}
 
 /* Form */
 .form-card h2{margin-bottom:6px;}
@@ -125,6 +134,11 @@ img{max-width:100%;display:block;}
 @media(max-width:860px){
   .doc-wrap{grid-template-columns:1fr;margin-top:-40px;}
   .form-card{order:-1;}
+  .peek{display:flex;align-items:center;gap:14px;background:var(--cream-2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:22px;}
+  .peek img{flex:none;width:112px;height:auto;border-radius:6px;border:1px solid var(--line);}
+  .peek span{display:block;font-size:13.5px;line-height:1.65;color:#2f3946;}
+  .peek b{display:block;font-size:14.5px;color:var(--blue-deep);}
+  .peek i{display:block;font-style:normal;font-weight:700;color:var(--blue);margin-top:3px;text-decoration:underline;}
 }
 
 /* 日本語の見出し・文は文節で改行 */
@@ -254,7 +268,7 @@ h1,h2,.subhero p,.done p,.sub{word-break:auto-phrase;}
 
   <div class="container doc-wrap">
     <!-- 資料の内容 -->
-    <div class="card">
+    <div class="card" id="docInfo">
       <div class="thumbs">
         <img class="t1" src="images/doc-cover.jpg" alt="採用支援サービスのご案内（表紙）" width="900" height="636" />
         <img class="t2" src="images/doc-page3.jpg" alt="SPRINGの採用支援（資料の中面）" width="900" height="636" loading="lazy" />
@@ -271,12 +285,20 @@ h1,h2,.subhero p,.done p,.sub{word-break:auto-phrase;}
         <li>料金の考え方・ご依頼の流れ</li>
         <li>会社概要</li>
       </ol>
+      <h3 class="inside-h">資料の中面（一部）</h3>
+      <div class="inside">
+        <figure><img src="images/doc-page6.jpg" alt="資料の中面：採用代行（RPO）でできること" width="720" height="510" loading="lazy" /><figcaption>採用代行でできること</figcaption></figure>
+        <figure><img src="images/doc-page9.jpg" alt="資料の中面：お悩み別のご支援内容" width="720" height="510" loading="lazy" /><figcaption>お悩み別のご支援内容</figcaption></figure>
+        <figure><img src="images/doc-page10.jpg" alt="資料の中面：支援事例（採用代行）" width="720" height="510" loading="lazy" /><figcaption>支援事例</figcaption></figure>
+        <figure><img src="images/doc-page13.jpg" alt="資料の中面：料金の考え方" width="720" height="510" loading="lazy" /><figcaption>料金の考え方</figcaption></figure>
+      </div>
       <p class="points"><b>こんな方におすすめ：</b>採用代行や採用コンサルの利用を検討中の方／社内稟議のために情報を整理したい方／自社に合う支援範囲を知りたい方</p>
     </div>
 
     <!-- フォーム -->
     <div class="card form-card" id="docCard">
       <form id="docForm" novalidate>
+        <a class="peek" href="#docInfo"><img src="images/doc-cover.jpg" alt="" width="900" height="636" /><span><b>全15ページ・PDF</b>支援内容・事例・料金の考え方・ご依頼の流れ<i>資料の内容を見る</i></span></a>
         <h2>資料ダウンロードのお申し込み</h2>
         <p class="sub">ご入力後すぐに、この画面から資料をダウンロードいただけます。</p>
         <div class="row"><label for="dCompany">会社名<span class="req">必須</span></label><input type="text" id="dCompany" name="company" placeholder="株式会社〇〇" autocomplete="organization" /></div>
